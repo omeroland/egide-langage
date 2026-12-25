@@ -1,0 +1,7 @@
+# spec: LEX-003, LEX-004
+# expect: lex-fail
+# diagnostic: E0051 at 7:8
+# An ideographic space (Zs other than U+0020) between tokens; outside comments and strings it is E0051.
+module tests.security.ideographic_space_between_tokens
+
+let x =　1

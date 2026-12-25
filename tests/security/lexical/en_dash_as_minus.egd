@@ -1,0 +1,7 @@
+# spec: LEX-060
+# expect: lex-fail
+# diagnostic: E0051 at 7:11
+# An en dash as a subtraction operator: a confusable operator is an unexpected character.
+module tests.security.en_dash_as_minus
+
+let x = 2 – 1

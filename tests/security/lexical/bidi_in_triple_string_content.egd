@@ -1,0 +1,9 @@
+# spec: LEX-003, LEX-051
+# expect: lex-fail
+# diagnostic: E0004 at 8:6
+# A raw RLO in the content of a triple-quoted string (LEX-051).
+module tests.security.bidi_in_triple_string_content
+
+let s = """
+    a‮b
+    """

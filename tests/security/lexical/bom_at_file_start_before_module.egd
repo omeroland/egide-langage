@@ -1,0 +1,7 @@
+﻿# spec: LEX-001
+# expect: lex-fail
+# diagnostic: E0002 at 1:1
+# A byte-order mark before the first declaration. Hidden by many editors; must be rejected at byte 0.
+module tests.security.bom_at_file_start_before_module
+
+let x = 1

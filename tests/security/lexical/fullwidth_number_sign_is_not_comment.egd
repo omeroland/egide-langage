@@ -1,0 +1,7 @@
+# spec: LEX-010, LEX-060
+# expect: lex-fail
+# diagnostic: E0051 at 7:11
+# A fullwidth number sign must not start a comment and hide code: only '#' does (LEX-010).
+module tests.security.fullwidth_number_sign_is_not_comment
+
+let x = 1 ＃ hidden
