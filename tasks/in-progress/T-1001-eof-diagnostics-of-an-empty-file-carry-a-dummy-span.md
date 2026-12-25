@@ -9,9 +9,9 @@ spec: [TOOL-040, TOOL-042]
 paths: [compiler/lib/syntax/, compiler/test/syntax/]
 estimate: S
 labels: []
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: syntax-engineer/agent-aab30e5f40b4fafc9
+claimed_at: 2026-12-25
 ---
 
 ## Goal
