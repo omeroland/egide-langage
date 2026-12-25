@@ -9,9 +9,9 @@ spec: [LEX-003, LEX-004, LEX-020]
 paths: [tests/security/lexical/]
 estimate: S
 labels: [security]
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: security-reviewer/claude-session-01NLgEFNgzVckBGnbQDhVtjU
+claimed_at: 2026-12-25
 ---
 
 ## Goal
