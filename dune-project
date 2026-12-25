@@ -17,6 +17,7 @@
  (depends
   (ocaml (>= 5.2))
   (dune (>= 3.14))
+  (cmdliner (>= 1.3))
   (menhir (>= 20231231))
   (sedlex (>= 3.2))
   (ppx_deriving (>= 6.0.3))

@@ -1,0 +1,14 @@
+; CLI and driver tests (T-0019, TOOL-040, TOOL-042). The CLI tests run the built egide executable
+; (declared in deps); the driver tests exercise egide.driver directly.
+
+(library
+ (name test_driver)
+ (inline_tests
+  (deps
+   ../../bin/main.exe))
+ (libraries
+  egide.driver
+  cmdliner
+  str)
+ (preprocess
+  (pps ppx_expect)))
