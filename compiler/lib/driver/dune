@@ -1,0 +1,6 @@
+; Command-line driver (T-0019): runs the cmdliner command tree and maps outcomes to egide's exit codes.
+
+(library
+ (name egide_driver)
+ (public_name egide.driver)
+ (libraries cmdliner))
