@@ -1,0 +1,7 @@
+# spec: LEX-003, LEX-055
+# expect: lex-fail
+# diagnostic: E0004 at 7:14
+# A raw RLO in a string nested in an interpolation: the recursive lexer must not skip the LEX-003 check.
+module tests.security.bidi_in_string_nested_in_interpolation
+
+let s = f"{"a‮b"}"

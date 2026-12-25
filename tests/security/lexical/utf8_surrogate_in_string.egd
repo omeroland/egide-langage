@@ -1,0 +1,7 @@
+# spec: LEX-001
+# expect: lex-fail
+# diagnostic: E0001 at 7:10
+# Attack. Ill-formed or overlong UTF-8 hides a forbidden or ASCII character from the source check; LEX-001 requires rejection.
+module tests.security.utf8_surrogate_in_string
+
+let s = "í €"

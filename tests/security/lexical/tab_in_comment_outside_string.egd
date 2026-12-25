@@ -1,0 +1,8 @@
+# spec: LEX-004
+# expect: lex-fail
+# diagnostic: E0005 at 7:4
+# A raw tab hides spacing inside a comment; LEX-004 allows HT only inside string literals.
+module tests.security.tab_in_comment_outside_string
+
+# a	b
+let x = 1

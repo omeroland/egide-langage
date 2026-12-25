@@ -1,0 +1,6 @@
+# spec: LEX-004
+# expect: lex-pass
+# Control. A raw tab inside a plain string is legal (LEX-004).
+module tests.security.tab_in_plain_string_control_is_accepted
+
+let s = "a	b"

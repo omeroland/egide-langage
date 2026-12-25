@@ -1,0 +1,7 @@
+# spec: LEX-050
+# expect: lex-fail
+# diagnostic: E0041 at 7:10
+# Zero-padding an escape to seven digits to disguise its value; at most six digits.
+module tests.security.escape_seven_hex_digits_padded
+
+let s = "\u{0000000041}"

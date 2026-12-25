@@ -1,0 +1,7 @@
+# spec: LEX-003, LEX-020
+# expect: lex-fail
+# diagnostic: E0004 at 7:7
+# A soft hyphen inside an identifier: invisible in most renderers.
+module tests.security.soft_hyphen_inside_identifier
+
+let ad­min = 1

@@ -1,0 +1,7 @@
+# spec: LEX-053
+# expect: lex-fail
+# diagnostic: E0043 at 7:12
+# A raw tab in a byte string; byte strings accept printable ASCII only.
+module tests.security.tab_in_byte_string
+
+let b = b"a	b"
