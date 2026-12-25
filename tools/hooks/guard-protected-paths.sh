@@ -9,6 +9,17 @@ file="$(printf '%s' "$input" | python3 -c 'import json,sys; d=json.load(sys.stdi
 [ -z "$file" ] && exit 0
 
 root="${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}"
+file="$(readlink -m -- "$file")"
+# A file may live in a linked worktree of this repository (e.g. .claude/worktrees/<id>/). Resolve its path and branch
+# against that worktree, not against the main checkout, otherwise every path in a worktree under .claude/ looks
+# protected and the branch reported is the main checkout's. Only worktrees registered by git for this repository are
+# accepted (longest prefix wins); a nested repository or a symlink cannot move the root, so it cannot dodge the guard.
+best="$root"
+while IFS= read -r wt; do
+  wt="$(readlink -m -- "$wt")"
+  if [[ "$file" == "$wt"/* && ${#wt} -gt ${#best} ]]; then best="$wt"; fi
+done < <(git -C "$root" worktree list --porcelain 2>/dev/null | sed -n 's/^worktree //p')
+root="$best"
 rel="${file#"$root"/}"
 branch="$(git -C "$root" symbolic-ref --short HEAD 2>/dev/null || echo detached)"
 
