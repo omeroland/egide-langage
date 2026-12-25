@@ -9,9 +9,9 @@ spec: [TOOL-040, TOOL-042]
 paths: [compiler/bin/, compiler/lib/driver/]
 estimate: S
 labels: []
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: tooling-engineer/agent-adbc1d47c48cd84c4
+claimed_at: 2026-12-25
 ---
 
 ## Goal
