@@ -9,9 +9,9 @@ spec: []
 paths: [docs/testing.md]
 estimate: S
 labels: [docs]
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: test-engineer/a7e3a37b72be1625b
+claimed_at: 2026-12-25
 ---
 
 ## Goal
