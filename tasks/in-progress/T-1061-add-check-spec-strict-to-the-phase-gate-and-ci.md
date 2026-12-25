@@ -9,9 +9,9 @@ spec: []
 paths: [tools/, Makefile]
 estimate: S
 labels: [ci]
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: release-manager/agent-a7bcaec94fbd900ed
+claimed_at: 2026-12-25
 ---
 
 ## Goal
