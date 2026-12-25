@@ -1,0 +1,7 @@
+# spec: LEX-050
+# expect: lex-fail
+# diagnostic: E0041 at 7:10
+# Attack. Seven hex digits: at most six are allowed (LEX-050), so an escape cannot be zero-padded past the limit.
+module tests.security.escape_seven_hex_digits
+
+let s = "\u{0000041}"

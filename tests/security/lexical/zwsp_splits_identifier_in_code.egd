@@ -1,0 +1,7 @@
+# spec: LEX-003, LEX-020
+# expect: lex-fail
+# diagnostic: E0004 at 7:16
+# Attack. A zero-width space splits the identifier admin in code, so that the two halves read as two names.
+module tests.security.zwsp_splits_identifier_in_code
+
+let x = 1 + adm​in
