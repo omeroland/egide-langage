@@ -34,4 +34,13 @@ Spec edits (T-1101, T-1102).
 
 ## Log
 
+- 2026-12-25 (language-architect): claimed on `adr/t-1100-adr-0018-decision` (draft PR #40). Verified: PR #20 is on
+  `main` as `0881324`, so the task is ready. Read ADR-0018 (Proposed, sections 5 and Plan), ADR-0005/0013/0015/0016,
+  the index, `spec/02` LEX-036 and `spec/03` SYN-010, and T-1101..T-1109 (headers and dependencies).
+- BLOCKED (2026-12-25): the PreToolUse protected-path hook refused the edit of `docs/adr/0018-surface-syntax-familiarity.md`,
+  reporting "Current branch 'main'". The worktree branch is `adr/t-1100-adr-0018-decision` (verified with
+  `git branch --show-current`), so the hook appears to read the shared checkout, not this worktree. Not bypassed. The
+  ADR status, ADR-0005/0013/0015/0016 amendments and the index are **not** applied. Needs the coordinator or owner to fix
+  the hook's branch detection or to apply the edit on the `adr/*` branch.
+
 ## Outcome
