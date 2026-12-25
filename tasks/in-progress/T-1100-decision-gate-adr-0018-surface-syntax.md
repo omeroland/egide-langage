@@ -9,9 +9,9 @@ spec: [SYN-010, LEX-036]
 paths: [docs/adr/]
 estimate: S
 labels: []
-status: backlog
-claimed_by:
-claimed_at:
+status: in-progress
+claimed_by: language-architect/session_01NLgEFNgzVckBGnbQDhVtjU
+claimed_at: 2026-12-25
 ---
 
 ## Goal
